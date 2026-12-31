@@ -116,7 +116,6 @@ export default function HomeScreen() {
         <View style={styles.footerColumn}><Text style={styles.footerHeading}>SPECIAL</Text>{['Couple Yoga','Animal Yoga For Kids','Special Gentle Weight Loss Programme','Diet Suggestions','Therapeutic Yoga','Prenatal Yoga'].map(x => <Text key={x} style={styles.footerItem}>▪  {x}</Text>)}</View>
       </View>
       <View style={styles.copyright}><Text style={styles.copyrightText}>© 2018 Race Yoga All Rights Reserved | Design &amp; Developed By Mayur Web Technology</Text></View>
-      <Pressable style={styles.sideStore}><Text style={styles.sideStoreText}>Organic Store</Text></Pressable>
       <Pressable onPress={() => goTo('hero')} style={styles.backTop}><Text style={styles.backTopText}>↑</Text></Pressable>
     </ScrollView>
   );
